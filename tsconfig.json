@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "lib": ["es2018", "dom"],
+    "types": ["cypress", "node"],
+    "moduleResolution": "node",
+    "downlevelIteration": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": false
+  },
+  "include": [
+    "**/*.ts",
+    "../node_modules/cypress",
+    "./support",
+    "./e2e"
+, "cypress/e2e/addBuyer.cy.ts", "cypress/support/e2e.ts", "cypress/support/commands.ts"  ]
+}
